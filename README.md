@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> Voicemail, c. 2025: voice messages left for people too frightened to answer their telephones, preserved forever and listened to never.
+> Voicemail, c. 2025: messages for the dead, left by the living who were too frightened to answer, archived forever and heard never.
